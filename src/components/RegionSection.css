@@ -1,0 +1,111 @@
+.region-section {
+  margin-bottom: 2px;
+}
+
+.continent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.continent-header:hover {
+  background: #eeeeee;
+}
+
+.continent-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expand-icon {
+  font-size: 12px;
+  color: #666;
+  transition: transform 0.2s ease;
+  width: 12px;
+  display: inline-block;
+}
+
+.expand-icon.expanded {
+  transform: rotate(0deg);
+}
+
+.continent-icon {
+  font-size: 16px;
+}
+
+.continent-name {
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.continent-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.stat-label {
+  color: #666;
+}
+
+.stat-count {
+  color: #333;
+  font-weight: 500;
+}
+
+.regions-list {
+  background: white;
+  border-left: 1px solid #e0e0e0;
+  border-right: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.region-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.region-item:last-child {
+  border-bottom: none;
+}
+
+.region-item:hover {
+  background: #f9f9f9;
+}
+
+.region-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.region-flag {
+  font-size: 16px;
+}
+
+.region-name {
+  font-size: 14px;
+  color: #333;
+}
+
+.base-badge {
+  background: #4285f4;
+  color: white;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
